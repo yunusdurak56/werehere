@@ -1,0 +1,10 @@
+sentence=input("Lutfen bir cumle giriniz: ")
+karakter_sayisi=len(sentence.replace(" ", ""))
+print(karakter_sayisi)
+word_count=sentence.split()
+print(len(word_count))
+uniq_word=set(word_count)
+print(uniq_word)
+longest_word=uniq_word.split()
+print(longest_word)
+
